@@ -40,6 +40,8 @@ namespace WindowsFormsApp1
         
         private void btn_Click(object sender, EventArgs e)
         {
+            if (textBox1.Text == "0")
+                textBox1.Text = "";
             Button btn = (Button)sender;
             textBox1.Text += btn.Text;
         }
@@ -147,6 +149,12 @@ namespace WindowsFormsApp1
                 textBox1.Text = textBox1.Text.Substring(0, textBox1.Text.Length - 1);
             else
                 textBox1.Text = "0";
+        }
+
+        private void btnComma_Click(object sender, EventArgs e)
+        {
+            if (!textBox1.Text.EndsWith(","))
+                btn_Click(sender, e);
         }
     }
 }

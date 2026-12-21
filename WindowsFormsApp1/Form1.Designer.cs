@@ -331,7 +331,7 @@
             this.btnComma.Tag = "";
             this.btnComma.Text = ",";
             this.btnComma.UseVisualStyleBackColor = false;
-            this.btnComma.Click += new System.EventHandler(this.btn_Click);
+            this.btnComma.Click += new System.EventHandler(this.btnComma_Click);
             // 
             // btn0
             // 
